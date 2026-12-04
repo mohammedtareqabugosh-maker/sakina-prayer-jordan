@@ -1,10 +1,10 @@
-const PRAYERS=[{key:'Fajr',name:'الفجر',icon:'☀',label:'صلاة الفجر'},{key:'Dhuhr',name:'الظهر',icon:'◉',label:'صلاة الظهر'},{key:'Asr',name:'العصر',icon:'◌',label:'صلاة العصر'},{key:'Maghrib',name:'المغرب',icon:'☼',label:'صلاة المغرب'},{key:'Isha',name:'العشاء',icon:'☾',label:'صلاة العشاء'}];
+const PRAYERS=[{key:'Fajr',name:'الفجر',icon:'🌅',label:'صلاة الفجر'},{key:'Dhuhr',name:'الظهر',icon:'☀️',label:'صلاة الظهر'},{key:'Asr',name:'العصر',icon:'🌤️',label:'صلاة العصر'},{key:'Maghrib',name:'المغرب',icon:'🌇',label:'صلاة المغرب'},{key:'Isha',name:'العشاء',icon:'🌙',label:'صلاة العشاء'}];
 const REASONS=['كنت نائمًا','كنت في العمل أو الدراسة','كنت خارج المنزل','نسيت الوقت','لم أكن مستعدًا','سبب آخر'];
 const ADHKAR=[['أستغفر الله','ثلاث مرات'],['اللهم أنت السلام ومنك السلام، تباركت يا ذا الجلال والإكرام.','مرة واحدة'],['سبحان الله','٣٣ مرة'],['الحمد لله','٣٣ مرة'],['الله أكبر','٣٣ مرة'],['لا إله إلا الله وحده لا شريك له، له الملك وله الحمد، وهو على كل شيء قدير.','مرة واحدة']];
 const SUNNAH={Fajr:{before:'ركعتان سنة مؤكدة',after:'لا توجد راتبة بعد الفجر'},Dhuhr:{before:'ركعتان سنة مؤكدة',after:'ركعتان سنة مؤكدة'},Asr:{before:'نافلة اختيارية قبل العصر',after:'لا توجد راتبة بعد العصر'},Maghrib:{before:'نافلة اختيارية قبل المغرب',after:'ركعتان سنة مؤكدة'},Isha:{before:'نافلة اختيارية قبل العشاء',after:'ركعتان سنة مؤكدة'}};let adhkarSession=null;const $=s=>document.querySelector(s), state={times:{},nextTimes:{}, loaded:false,modalEntry:null,selectedReason:null,viewDate:new Date(),settings:{adhan:true,later:true,missed:true,theme:'light'},sent:{}};
 const load=(k,f)=>{try{return JSON.parse(localStorage.getItem(k))??f}catch{return f}}, save=(k,v)=>localStorage.setItem(k,JSON.stringify(v));
 let records=load('sakina-records',{});state.settings={...state.settings,...load('sakina-settings',{})};state.sent=load('sakina-sent',{});
-function applyTheme(){document.documentElement.dataset.theme=state.settings.theme||'light'}
+function applyTheme(){const theme=state.settings.theme||'light';document.documentElement.dataset.theme=theme;const meta=document.querySelector('meta[name="theme-color"]');if(meta)meta.content=theme==='dark'?'#111713':'#0c2824'}
 applyTheme();
 function keyDate(d){return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`}
 function monday(d){const x=new Date(d);x.setHours(0,0,0,0);x.setDate(x.getDate()-(x.getDay()+6)%7);return x}
