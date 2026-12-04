@@ -114,3 +114,7 @@ body::before{content:"";position:fixed;inset:-24%;z-index:0;pointer-events:none;
 @keyframes calmAura{from{transform:translate3d(-.7%,0,0) scale(1)}to{transform:translate3d(.8%,1%,0) scale(1.04)}}
 @media(max-width:420px){.tab-bar{width:calc(100% - 20px);gap:2px;padding:6px}.tab-item{min-height:56px;font-size:9px}.tab-icon{width:32px;height:26px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}body::before{animation:none}}
+/* Each tab is an independent app screen */
+.app-page[hidden]{display:none!important}.app-page:not([hidden]){animation:iosPageIn .32s var(--motion-ease) both}.page-title{padding:24px 0 8px}.page-title h1{font-size:clamp(27px,7vw,36px);margin:8px 0}.page-title p{margin:0;color:var(--ios-secondary);font-size:14px}.app-page>footer{margin-top:32px}
+
+
