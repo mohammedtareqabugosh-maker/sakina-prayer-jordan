@@ -13,4 +13,21 @@ body{background:#f2f2f7;color:#1c1c1e;font-family:-apple-system,BlinkMacSystemFo
 .modal-backdrop{background:#0006;backdrop-filter:blur(7px)}.modal-panel{border-radius:24px 24px 0 0;box-shadow:0 -8px 30px #00000012}.close-btn{background:#e5e5ea;color:#6e6e73}.modal-symbol{color:#007aff}.modal-panel h2{font-size:23px;font-weight:700}.reason-choice{background:#f2f2f7;border:1px solid transparent;color:#3a3a3c;border-radius:18px}.reason-choice.selected{background:#e5f1ff;border-color:#80b6ff;color:#0063ce}.other-label{color:#6e6e73}.other-label textarea{background:#f9f9fb;border-color:#e5e5ea;border-radius:14px}.primary-btn{background:#007aff;border-radius:14px;font-weight:650}.skip-btn{color:#007aff}.toggle-row{border-color:#e5e5ea}.toggle-row input{accent-color:#007aff}.small-print{color:#8e8e93!important}.toast{background:#1c1c1e;border-radius:18px}
 @media(min-width:650px){.modal-panel{border-radius:24px}}
  #themeSelect{appearance:none;border:1px solid #e5e5ea;border-radius:9px;padding:7px 28px 7px 11px;color:#007aff;background:#f2f2f7;font-weight:600;cursor:pointer}html[data-theme="dark"] #themeSelect{color:#f5f5f7;background:#2c2c2e;border-color:#48484a}
+/* Dark appearance */
+html[data-theme="dark"]{color-scheme:dark;--ink:#f5f5f7;--muted:#a1a1a6;--green:#0a84ff;--mint:#1c2a3a;--gold:#d0b77c;--paper:#000;--white:#1c1c1e;--line:#38383a;--red:#ff6961}
+html[data-theme="dark"] body{background:#000;color:#f5f5f7}
+html[data-theme="dark"] .brand,html[data-theme="dark"] .icon-button,html[data-theme="dark"] .prayer-row,html[data-theme="dark"] .mark-btn,html[data-theme="dark"] .modal-panel,html[data-theme="dark"] .reason-choice{background:#1c1c1e;color:#f5f5f7}
+html[data-theme="dark"] .brand-mark,html[data-theme="dark"] .primary-btn{background:#0a84ff;color:#fff}
+html[data-theme="dark"] .welcome{background:linear-gradient(145deg,#18283c,#17202c 60%,#1b2431);border-color:#303a48;box-shadow:none}
+html[data-theme="dark"] .welcome-art{background:#23344b}html[data-theme="dark"] .arch{border-color:#536781}
+html[data-theme="dark"] .welcome p,html[data-theme="dark"] .welcome em{color:#8abfff}
+html[data-theme="dark"] .prayer-row.active{background:#18283c;box-shadow:inset 0 0 0 1px #315883}
+html[data-theme="dark"] .prayer-symbol,html[data-theme="dark"] .day-chip strong,html[data-theme="dark"] .insight,html[data-theme="dark"] .pill,html[data-theme="dark"] .dhikr-icon,html[data-theme="dark"] .close-btn,html[data-theme="dark"] .toggle-row select,html[data-theme="dark"] #themeSelect{background:#2c2c2e;color:#64aaff;border-color:#48484a}
+html[data-theme="dark"] .progress-track,html[data-theme="dark"] .week-bar,html[data-theme="dark"] .mark-btn{background:#2c2c2e}
+html[data-theme="dark"] .dhikr,html[data-theme="dark"] .adhkar-top,html[data-theme="dark"] .toggle-row{border-color:#38383a}
+html[data-theme="dark"] .other-label textarea{background:#2c2c2e;color:#f5f5f7;border-color:#48484a}
+html[data-theme="dark"] .modal-backdrop{background:#000a}
+.sunnah-card{padding:15px 17px;margin-bottom:10px}.sunnah-heading b,.sunnah-heading small{display:block}.sunnah-heading b{font-size:14px}.sunnah-heading small{font-size:10px;color:var(--muted);margin-top:3px}.sunnah-list{margin-top:10px}.sunnah-row{display:grid;grid-template-columns:65px 1fr 1fr;gap:8px;padding:9px 0;border-top:1px solid var(--line);font-size:11px}.sunnah-row strong{font-size:12px}.sunnah-row span{color:var(--muted);line-height:1.6}.adhkar-progress{display:block;color:var(--muted);font-size:11px;margin-top:10px}.adhkar-prayer-name{margin-bottom:10px!important;color:#007aff!important}.adhkar-step{padding:14px;border-radius:15px;background:#f2f2f7;font-size:17px;line-height:1.9}.adhkar-step small{display:block;color:var(--muted);font-size:11px}.adhkar-step.sunnah-step{font-size:14px}
+html[data-theme="dark"] .adhkar-step{background:#2c2c2e;color:#f5f5f7}.adhkar-modal-panel{width:min(100%,460px)}
+@media(max-width:649px){.modal{align-items:center;padding:16px}.modal-panel{width:min(100%,460px);border-radius:24px;max-height:88dvh}}
 
