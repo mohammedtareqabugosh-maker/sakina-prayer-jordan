@@ -117,4 +117,11 @@ body::before{content:"";position:fixed;inset:-24%;z-index:0;pointer-events:none;
 /* Each tab is an independent app screen */
 .app-page[hidden]{display:none!important}.app-page:not([hidden]){animation:iosPageIn .32s var(--motion-ease) both}.page-title{padding:24px 0 8px}.page-title h1{font-size:clamp(27px,7vw,36px);margin:8px 0}.page-title p{margin:0;color:var(--ios-secondary);font-size:14px}.app-page>footer{margin-top:32px}
 
+/* Keep dialogs centered and bounded in installed desktop windows */
+.modal{position:fixed!important;inset:0!important;display:none;align-items:center!important;justify-content:center!important;padding:24px;box-sizing:border-box;z-index:100!important}
+.modal.open{display:flex!important}
+.modal-backdrop{position:absolute!important;inset:0!important}
+.modal .modal-panel{position:relative!important;width:min(100%,520px)!important;max-height:calc(100dvh - 48px)!important;margin:auto!important;overflow-y:auto!important;border-radius:28px!important;flex:0 1 auto}
+.modal .settings-panel{width:min(100%,560px)!important}
+
 
