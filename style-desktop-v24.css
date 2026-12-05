@@ -199,3 +199,16 @@ html[data-theme] .toast.show{opacity:1;transform:translate(-50%,0) scale(1)}
 .tone-file-label,.tone-action{display:inline-flex;align-items:center;justify-content:center;min-height:34px;padding:7px 11px;border:1px solid var(--accent-edge);border-radius:11px;color:var(--accent);background:var(--accent-soft);font:inherit;font-size:12px;cursor:pointer}.tone-file-label input{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}
 .tone-file-name{max-width:130px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--ios-secondary);font-size:11px}.tone-action{background:var(--ios-surface)}.tone-delete{color:#ff453a}
 @media(max-width:520px){.alarm-settings{padding:13px}.prayer-alarm-controls{gap:6px}.tone-file-name{max-width:90px}}
+
+
+/* Inline prayer alarms beside each prayer card */
+.prayer-row{row-gap:10px}
+.prayer-alarm-inline{grid-column:1/-1;display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding-top:9px;border-top:1px solid var(--ios-border)}
+.inline-alarm-toggle,.inline-alarm-duration{display:inline-flex;align-items:center;gap:5px;color:var(--ios-secondary);font-size:11px}
+.inline-alarm-toggle input{accent-color:var(--accent);width:16px;height:16px}
+.inline-alarm-toggle:has(input:checked){color:var(--accent);font-weight:700}
+.inline-alarm-duration select{padding:6px 8px;border:1px solid var(--ios-border);border-radius:10px;background:var(--ios-surface);color:var(--ios-text);font-size:11px}
+.prayer-alarm-inline .tone-file-label,.prayer-alarm-inline .tone-action{min-height:30px;padding:5px 9px;font-size:11px}
+.prayer-alarm-inline .tone-file-name{max-width:110px}
+.inline-tone-test,.inline-tone-delete{width:30px;height:30px;min-width:30px;padding:0!important;border-radius:10px!important}
+@media(max-width:420px){.prayer-row{grid-template-columns:1fr auto auto;gap:8px;padding:11px}.prayer-alarm-inline{gap:6px}.inline-alarm-toggle,.inline-alarm-duration{font-size:10px}.prayer-alarm-inline .tone-file-name{max-width:74px}}
