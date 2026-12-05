@@ -2,7 +2,9 @@ import webpush from "npm:web-push@3.6.7";
 import { createClient } from "npm:@supabase/supabase-js@2";
 
 const SUPABASE_URL = Deno.env.get("SUPABASE_URL")!;
-const SERVICE_KEY = Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!;
+const SECRET_KEYS = JSON.parse(Deno.env.get("SUPABASE_SECRET_KEYS") || "{}");
+const SERVICE_KEY = Deno.env.get("SUPABASE_SERVICE_ROLE_KEY") || SECRET_KEYS.default;
+if (!SERVICE_KEY) throw new Error("Supabase service key is unavailable");
 const APP_ORIGIN = "https://mohammedtareqabugosh-maker.github.io";
 const APP_URL = APP_ORIGIN + "/sakina-prayer-jordan/";
 const API = SUPABASE_URL + "/rest/v1";
