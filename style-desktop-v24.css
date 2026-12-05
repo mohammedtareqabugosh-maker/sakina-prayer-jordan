@@ -188,3 +188,14 @@ html[data-theme] .toast{
 }
 html[data-theme] .toast.show{opacity:1;transform:translate(-50%,0) scale(1)}
 @media(max-width:380px){html[data-theme] .toast{font-size:14px!important;padding:12px 15px}}
+
+
+/* Per-prayer alarms */
+.alarm-settings{margin:14px 0;padding:16px;border:1px solid var(--ios-border);border-radius:20px;background:var(--ios-surface)}
+.alarm-settings-heading{display:grid;gap:5px;margin-bottom:12px}.alarm-settings-heading b{font-size:15px}.alarm-settings-heading small{color:var(--ios-secondary);font-size:12px;line-height:1.7}
+.prayer-alarm-list{display:grid;gap:9px}.prayer-alarm-row{padding:12px;border:1px solid var(--ios-border);border-radius:16px;background:color-mix(in srgb,var(--ios-surface) 92%,var(--accent) 8%)}
+.prayer-alarm-toggle{display:flex;align-items:center;gap:9px;font-weight:700}.prayer-alarm-toggle input{accent-color:var(--accent)}.prayer-alarm-controls{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:10px}
+.alarm-duration-label{display:flex;align-items:center;gap:6px;color:var(--ios-secondary);font-size:12px}.alarm-duration-label select{padding:8px 10px;border:1px solid var(--ios-border);border-radius:11px;color:var(--ios-text);background:var(--ios-surface)}
+.tone-file-label,.tone-action{display:inline-flex;align-items:center;justify-content:center;min-height:34px;padding:7px 11px;border:1px solid var(--accent-edge);border-radius:11px;color:var(--accent);background:var(--accent-soft);font:inherit;font-size:12px;cursor:pointer}.tone-file-label input{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}
+.tone-file-name{max-width:130px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--ios-secondary);font-size:11px}.tone-action{background:var(--ios-surface)}.tone-delete{color:#ff453a}
+@media(max-width:520px){.alarm-settings{padding:13px}.prayer-alarm-controls{gap:6px}.tone-file-name{max-width:90px}}
