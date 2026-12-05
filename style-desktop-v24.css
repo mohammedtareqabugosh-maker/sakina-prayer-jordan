@@ -212,3 +212,8 @@ html[data-theme] .toast.show{opacity:1;transform:translate(-50%,0) scale(1)}
 .prayer-alarm-inline .tone-file-name{max-width:110px}
 .inline-tone-test,.inline-tone-delete{width:30px;height:30px;min-width:30px;padding:0!important;border-radius:10px!important}
 @media(max-width:420px){.prayer-row{grid-template-columns:1fr auto auto;gap:8px;padding:11px}.prayer-alarm-inline{gap:6px}.inline-alarm-toggle,.inline-alarm-duration{font-size:10px}.prayer-alarm-inline .tone-file-name{max-width:74px}}
+
+/* Fine-grained alarm duration control: one second to five minutes */
+.inline-alarm-duration{gap:5px}
+.inline-alarm-duration input[type=range]{width:clamp(64px,18vw,110px);height:20px;accent-color:var(--accent);touch-action:pan-y}
+.inline-alarm-duration output{min-width:42px;color:var(--accent);font:600 11px ui-monospace,monospace;direction:ltr;text-align:center}
