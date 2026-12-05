@@ -1,5 +1,5 @@
-const CACHE='sakina-v28';
-const FILES=['./','./index.html','./style-desktop-v24.css','./script.js?v=ios-14','./manifest.json','./icon.svg'];
+const CACHE='sakina-v29';
+const FILES=['./','./index.html','./style-desktop-v24.css','./script.js?v=ios-15','./manifest.json','./icon.svg'];
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(FILES)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(key=>key.startsWith('sakina-')&&key!==CACHE).map(key=>caches.delete(key)))).then(()=>self.clients.claim())));
 self.addEventListener('push',event=>{
